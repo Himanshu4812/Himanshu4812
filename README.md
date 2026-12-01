@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Himanshu](https://portfolioofhimanshu.vercel.app/)
+# 👋 Hi, I'm [Himanshu](https://himanshukumar.cv/)
 
 🚀 **Full-Stack Developer (MERN)** | Open-Source Enthusiast | Problem Solver  
 
